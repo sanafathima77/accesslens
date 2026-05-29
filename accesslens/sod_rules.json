@@ -1,0 +1,46 @@
+{
+  "sod_rules": [
+    {
+      "name": "Create & Approve Payments",
+      "entitlements": ["payment.create", "payment.approve"],
+      "severity": "CRITICAL",
+      "description": "One person can both raise and approve payments, enabling fraudulent disbursement."
+    },
+    {
+      "name": "Vendor Master & Payment Approval",
+      "entitlements": ["vendor.create", "payment.approve"],
+      "severity": "CRITICAL",
+      "description": "Can create a fake vendor and approve payments to it."
+    },
+    {
+      "name": "Purchase Order Self-Approval",
+      "entitlements": ["po.create", "po.approve"],
+      "severity": "HIGH",
+      "description": "Raises and approves own purchase orders with no second control."
+    },
+    {
+      "name": "Access Grant & Self-Review",
+      "entitlements": ["access.grant", "access.review"],
+      "severity": "HIGH",
+      "description": "Grants access and signs off on its own recertification."
+    },
+    {
+      "name": "Salary Edit & Approval",
+      "entitlements": ["hr.edit_salary", "hr.approve_salary"],
+      "severity": "HIGH",
+      "description": "Can change and approve compensation without independent review."
+    },
+    {
+      "name": "Deploy Own Unreviewed Code",
+      "entitlements": ["code.deploy", "code.review"],
+      "severity": "MEDIUM",
+      "description": "Approves and ships own code to production (change-control SoD gap)."
+    },
+    {
+      "name": "Post & Reconcile Ledger",
+      "entitlements": ["gl.post", "gl.reconcile"],
+      "severity": "MEDIUM",
+      "description": "Posts journal entries and reconciles the same accounts."
+    }
+  ]
+}

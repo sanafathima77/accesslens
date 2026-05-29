@@ -1,0 +1,16 @@
+user_id,full_name,department,role,status,last_login,entitlements
+U1001,Aisha Khan,Finance,AP Clerk,active,2026-05-20,payment.create;vendor.view;gl.post
+U1002,Daniel Roy,Finance,AP Clerk,active,2026-05-18,payment.create;payment.approve;vendor.create;gl.post
+U1003,Priya Nair,Finance,Finance Manager,active,2026-05-22,po.create;po.approve;gl.post;gl.reconcile;payment.view
+U1004,Omar Aziz,Procurement,Buyer,active,2026-05-19,po.create;vendor.view
+U1005,Lena Park,Procurement,Buyer,active,2026-05-15,po.create;po.approve;vendor.create;vendor.approve;payment.view;gl.post;contract.sign
+U1006,Sam Verma,Engineering,Developer,active,2026-05-21,code.deploy;code.review;repo.read;repo.write
+U1007,Maya Iyer,Engineering,Developer,active,2026-05-23,repo.read;repo.write;code.commit
+U1008,John Mathew,IT,IAM Engineer,active,2026-05-24,user.provision;user.deprovision;access.grant;access.review;admin.iam
+U1009,Sara Joseph,IT,IAM Engineer,active,2026-01-04,user.provision;user.deprovision;access.grant;admin.iam;admin.prod
+U1010,Karthik Rao,HR,HR Specialist,active,2026-05-20,hr.edit_salary;hr.approve_salary;hr.view
+U1011,Fatima Noor,HR,HR Specialist,active,2026-05-17,hr.view;hr.edit_salary
+U1012,Raj Mehta,Finance,AP Clerk,disabled,2026-02-10,payment.create;vendor.view;gl.post
+U1013,Nina Costa,Operations,Analyst,active,2025-12-15,report.view;dashboard.view
+U1014,Leo Tan,Engineering,Developer,active,2026-05-22,repo.read;repo.write
+U1015,Hana Said,IT,Sysadmin,active,2026-02-28,admin.prod;server.access;backup.run
